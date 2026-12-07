@@ -1,0 +1,6 @@
+target/
+data/data_parkir.csv
+data/*.rusak
+*.class
+.idea/
+.vscode/
